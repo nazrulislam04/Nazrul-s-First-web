@@ -1,0 +1,309 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Rushlox FF Gaming World</title>
+
+<style>
+
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+font-family:Arial,sans-serif;
+scroll-behavior:smooth;
+}
+
+body{
+background:#000;
+color:white;
+transition:0.5s;
+}
+
+.dark{
+background:white;
+color:black;
+}
+
+nav{
+display:flex;
+justify-content:space-between;
+padding:20px;
+background:#111;
+position:sticky;
+top:0;
+}
+
+.logo{
+font-size:25px;
+font-weight:bold;
+color:#00ffff;
+}
+
+nav button{
+padding:10px;
+border:none;
+border-radius:10px;
+cursor:pointer;
+}
+
+.hero{
+height:90vh;
+display:flex;
+justify-content:center;
+align-items:center;
+flex-direction:column;
+text-align:center;
+padding:20px;
+}
+
+.hero h1{
+font-size:40px;
+margin-bottom:20px;
+}
+
+.hero p{
+font-size:18px;
+margin-bottom:25px;
+}
+
+.btn{
+padding:15px 25px;
+background:#00ffff;
+color:black;
+border:none;
+border-radius:15px;
+cursor:pointer;
+font-weight:bold;
+text-decoration:none;
+}
+
+section{
+padding:50px 20px;
+}
+
+h2{
+text-align:center;
+margin-bottom:30px;
+}
+
+.gallery{
+display:grid;
+grid-template-columns:1fr;
+gap:20px;
+}
+
+.gallery img{
+width:100%;
+border-radius:20px;
+}
+
+.card{
+background:#111;
+padding:20px;
+border-radius:20px;
+margin-top:20px;
+}
+
+.download-btn{
+display:block;
+text-align:center;
+padding:15px;
+background:#00ff99;
+color:black;
+border-radius:20px;
+text-decoration:none;
+font-weight:bold;
+margin-top:15px;
+}
+
+.youtube{
+background:red;
+color:white;
+}
+
+.contact input,
+.contact textarea{
+width:100%;
+padding:15px;
+margin-top:10px;
+border:none;
+border-radius:10px;
+}
+
+.contact button{
+margin-top:15px;
+padding:15px;
+border:none;
+border-radius:15px;
+cursor:pointer;
+}
+
+footer{
+padding:30px;
+text-align:center;
+background:#111;
+margin-top:50px;
+}
+
+.top{
+position:fixed;
+right:20px;
+bottom:20px;
+padding:15px;
+border:none;
+border-radius:50%;
+cursor:pointer;
+background:#00ffff;
+}
+
+</style>
+</head>
+<body>
+
+<nav>
+<div class="logo">Rushlox FF</div>
+
+<button onclick="darkMode()">
+Dark Mode
+</button>
+</nav>
+
+
+<div class="hero">
+
+<h1>Rushlox FF Gaming World</h1>
+
+<p>Welcome Gamers!</p>
+
+<a href="#gallery" class="btn">
+Explore More
+</a>
+
+</div>
+
+
+
+<section id="gallery">
+
+<h2>Gaming Gallery</h2>
+
+<div class="gallery">
+
+<img src="1748498643844">
+
+<div class="card">
+<h3>Coming Soon</h3>
+<p>New Gaming Photos Coming Soon.</p>
+</div>
+
+<div class="card">
+<h3>Coming Soon</h3>
+<p>More Free Fire Content Coming Soon.</p>
+</div>
+
+</div>
+
+</section>
+
+
+
+
+<section>
+
+<h2>Download Free Fire</h2>
+
+<a class="download-btn"
+href="https://play.google.com/store/apps/details?id=com.dts.freefireth"
+target="_blank">
+
+Download Free Fire
+
+</a>
+
+</section>
+
+
+
+
+<section>
+
+<h2>My YouTube Channel</h2>
+
+<a class="download-btn youtube"
+href="https://youtube.com/@rushloxff?si=LEcvhYDS29dRyig3"
+target="_blank">
+
+Subscribe Rushlox FF
+
+</a>
+
+</section>
+
+
+
+
+<section class="contact">
+
+<h2>Contact Me</h2>
+
+<input type="text"
+placeholder="Your Name">
+
+<input type="email"
+placeholder="Your Email">
+
+<textarea rows="5"
+placeholder="Write Your Message"></textarea>
+
+
+<a href="mailto:nazrulking24@gmail.com">
+
+<button>
+
+Send Email
+
+</button>
+
+</a>
+
+</section>
+
+
+
+
+<footer>
+
+<h3>Rushlox FF Gaming World</h3>
+
+<p>Made By Nazrul</p>
+
+<p>© 2026 All Rights Reserved.</p>
+
+</footer>
+
+
+
+
+<button class="top"
+onclick="window.scrollTo(0,0)">
+↑
+</button>
+
+
+
+<script>
+
+function darkMode(){
+
+document.body.classList.toggle("dark");
+
+}
+
+alert("Welcome To Rushlox FF Gaming World!");
+
+</script>
+
+</body>
+</html>
